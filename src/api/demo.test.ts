@@ -78,6 +78,12 @@ describe('demo api', () => {
     expect((await api.searchItems('a')).length).toBe(2);
   });
 
+  test('searchItems tolerates items without a name', async () => {
+    const f = fx();
+    f.items.push({ ItemCode: 'NONAME', ItemName: null, BarCode: null, ItemWarehouseInfoCollection: [] });
+    expect((await createDemoApi(f, today).searchItems('tornillo')).map((i) => i.ItemCode)).toEqual(['A']);
+  });
+
   test('returned data is a copy', async () => {
     const api = createDemoApi(fx(), today);
     (await api.openDocs('PurchaseOrders', '01'))[0].DocumentLines[0].RemainingOpenQuantity = 0;

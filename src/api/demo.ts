@@ -32,7 +32,7 @@ export function createDemoApi(fx: Fixtures, today = new Date()): Api {
     getItems: (codes) => copy(s.items.filter((i) => codes.includes(i.ItemCode))),
     searchItems: (q) => {
       const n = q.trim().toLowerCase();
-      return copy(s.items.filter((i) => i.ItemCode.toLowerCase().includes(n) || i.ItemName.toLowerCase().includes(n)).slice(0, 20));
+      return copy(s.items.filter((i) => i.ItemCode.toLowerCase().includes(n) || (i.ItemName ?? '').toLowerCase().includes(n)).slice(0, 20));
     },
     post: async (kind, body) => {
       const resolved = resolve(kind, body); // validate everything before mutating anything

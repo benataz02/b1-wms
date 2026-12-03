@@ -7,6 +7,7 @@ import { useEffect, useState } from 'react';
 import { api } from './api';
 import type { Warehouse } from './api/types';
 import { Dashboard } from './screens/Dashboard';
+import { DocFlow } from './screens/DocFlow';
 import { Stock } from './screens/Stock';
 import type { Screen } from './screens/types';
 
@@ -54,6 +55,7 @@ export default function App() {
           </div>
           {error && <MessageStrip design="Negative" onClose={() => setError('')}>{error}</MessageStrip>}
           {screen === 'dash' && <Dashboard {...props} />}
+          {(screen === 'receive' || screen === 'pick') && <DocFlow key={screen + whs} flow={screen} {...props} />}
           {screen === 'stock' && <Stock {...props} />}
         </main>
       </div>
