@@ -1,0 +1,3275 @@
+{
+ "warehouses": [
+  {
+   "WarehouseCode": "01",
+   "WarehouseName": "DONOSTI ALMACÉN GENERAL"
+  },
+  {
+   "WarehouseCode": "02",
+   "WarehouseName": "DONOSTI SALA FORMATOS"
+  },
+  {
+   "WarehouseCode": "03",
+   "WarehouseName": "ZAMUNIO ALMACÉN GENERAL"
+  },
+  {
+   "WarehouseCode": "EXT",
+   "WarehouseName": "EXTERNO"
+  }
+ ],
+ "purchaseOrders": [
+  {
+   "DocEntry": 8693,
+   "DocNum": 261540,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ZAC0091_1436",
+     "ItemDescription": "CARATULA CAJA EFDI (NFC) 95X45MM CON 4 AUJEROS",
+     "RemainingOpenQuantity": 110,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8692,
+   "DocNum": 261539,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-12-15",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "WAA23500D24XZ",
+     "ItemDescription": "HBB BUTTON OTIS",
+     "RemainingOpenQuantity": 30,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8691,
+   "DocNum": 261538,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-05",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "ZAC0164_0024",
+     "ItemDescription": "C10_O.260.868_CARTEL ALUMINIO_MOD.PISADOR_OP70. A4. FONDO BLANCO + 2 COLORES. 4 AGUJEROS",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8690,
+   "DocNum": 261537,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-08",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "COTR000136",
+     "ItemDescription": "ETIQUETA EMBLEMA CMTI 130X130 GEOMETRIA ESPECIAL. EN PVC BLANCO",
+     "RemainingOpenQuantity": 100,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8689,
+   "DocNum": 261536,
+   "CardCode": "P0050",
+   "CardName": "VASCONGADA DE ALCOHOLES S.L.",
+   "DocDueDate": "2026-09-23",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "MCP_ACIDO SULFURICO",
+     "ItemDescription": "ACIDO SULFURICO 98% litros (10 BIDONES)",
+     "RemainingOpenQuantity": 370,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8688,
+   "DocNum": 261535,
+   "CardCode": "P1148",
+   "CardName": "PROQUIMIA S.A.",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "MCP_PROMAT35",
+     "ItemDescription": "PROMAT 35 (SACOS 25 KG)",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8687,
+   "DocNum": 261534,
+   "CardCode": "P0681",
+   "CardName": "ALDEKO CONSUMIBLES Y MAQUINARIA S.L.",
+   "DocDueDate": "2026-09-23",
+   "DocumentLines": [
+    {
+     "LineNum": 1,
+     "ItemCode": "MCP_TINTADUBUI",
+     "ItemDescription": "TINTA NEGRA DUBUIT SERIE 8500 (ST-011) 2 COMPONENTES",
+     "RemainingOpenQuantity": 2,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "MCP_ENDURECEDOR",
+     "ItemDescription": "ENDURECEDOR GL SERIE 8500 (250GRAMOS) \"TINTA DUBUIT\" ST-090",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8686,
+   "DocNum": 261533,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ZAC0273_1597A",
+     "ItemDescription": "\"LogoMetall \"\"ABM Ergonomic Style\"\" 26x9,6 mm R2,6 thick foam adhesive\"",
+     "RemainingOpenQuantity": 2000,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8685,
+   "DocNum": 261532,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "100046",
+     "ItemDescription": "LOGOFORM KEBA BRAILLE EVO BRAILLE-PIKTOGRAM BANKNOTEN 99,5X89,5",
+     "RemainingOpenQuantity": 50,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8681,
+   "DocNum": 261528,
+   "CardCode": "P0506",
+   "CardName": "ESMERALDA, S.L.",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "GG_VARIOS",
+     "ItemDescription": "CUBO DE BASURA CON TAPA DE 100L DE 52x65",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8680,
+   "DocNum": 261527,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-09-28",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "C1197_0270",
+     "ItemDescription": "PLACA ALUMINIO EVEC 150X105X1 IMP MASA NEGRO SERIGRAFIA . ADH 120 MCR Y ESQ R",
+     "RemainingOpenQuantity": 50,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8677,
+   "DocNum": 261524,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-07",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ATHADER_1500X900",
+     "ItemDescription": "PLACA ALUM. LACADO BLANCO ATHADER LOGO HORIZONTAL 1500x900X1.5 . 12 AGUJ Y ESQUINAS",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "ATHADER_CT3300000",
+     "ItemDescription": "PLACA ATHADER 1800X400-FONDO LACADO BLANCO LOGO HORIZONTAL segun archivo, 10 AGUJEROS ESQUINAS R",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8676,
+   "DocNum": 261523,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-09",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ZAC0353_0011",
+     "ItemDescription": "Etiqueta 55x15 mm poliéster plata mate",
+     "RemainingOpenQuantity": 0,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Close"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "29469595",
+     "ItemDescription": "PLACA ALUMINIO VESTAS HUB ASSEMBLY 112x71 mm 4 AGUJEROS",
+     "RemainingOpenQuantity": 500,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03",
+     "RemainingOpenQuantity": 0,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Close"
+    },
+    {
+     "LineNum": 4,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8675,
+   "DocNum": 261522,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-02",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "066353",
+     "ItemDescription": "PLACA URRETXU 100x70 mm GRANDE M-00-31-006\"",
+     "RemainingOpenQuantity": 500,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8674,
+   "DocNum": 261521,
+   "CardCode": "P0939",
+   "CardName": "Amazon EU S.a.r.L.",
+   "DocDueDate": "2026-09-21",
+   "DocumentLines": [
+    {
+     "LineNum": 1,
+     "ItemCode": "MCP_TERMOSTATO.INFRAROJO",
+     "ItemDescription": "TERMOSTATO INFRAROJO SQECH LASER",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8673,
+   "DocNum": 261520,
+   "CardCode": "P0740",
+   "CardName": "ALUMISAN",
+   "DocDueDate": "2026-09-28",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "MP_AC_5005H24_1",
+     "ItemDescription": "ALUMINIO CRUDO 5005 2000x1000x1mm (H24)",
+     "RemainingOpenQuantity": 100,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "MP_AC_5005H24_2",
+     "ItemDescription": "ALUMINIO CRUDO 5005 2000x1250x2mm (H24) CON FILM 1 CARA",
+     "RemainingOpenQuantity": 30,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "MP_AC_5005H24_3",
+     "ItemDescription": "ALUMINIO CRUDO 5005 2000x1000x3mm (H24) ARQUITECTURAL SEPARADO POR PLÁSTICO",
+     "RemainingOpenQuantity": 25,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8672,
+   "DocNum": 261519,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-23",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "MUESTRAS",
+     "ItemDescription": "PLACA ATHADER 1800X400x1-FONDO LACADO BLANCO LOGO HORIZONTAL segun archivo, 10AGUJEROS y ESQUINAS",
+     "RemainingOpenQuantity": 0,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Close"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03. placa unica",
+     "RemainingOpenQuantity": 0,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Close"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "ATHADER_CT3300000",
+     "ItemDescription": "PENDIENTE PRECIO- PLACA ATHADER 1800X400-FONDO LACADO BLANCO LOGO HORIZONTAL segun archivo, 10 AGUJEROS ESQUINAS R",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 4,
+     "ItemCode": "ATHADER_1500X900",
+     "ItemDescription": "PENDIENTE PRECIO-PLACA ALUM. LACADO BLANCO ATHADER LOGO HORIZONTAL 1500x900X1.5 . 12 AGUJ Y ESQUINAS",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8670,
+   "DocNum": 261517,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-05",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "PZL-3642",
+     "ItemDescription": "PLANO 130028294 ETIQ VINILO 140X30",
+     "RemainingOpenQuantity": 30,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8669,
+   "DocNum": 261516,
+   "CardCode": "P0597",
+   "CardName": "APLICACIONES DEL ALUMINIO S.A. (ADASA)",
+   "DocDueDate": "2026-10-05",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ZAC0420_0024B",
+     "ItemDescription": "Emblema Vitro 3D EUN Ø 40 mm ext. y Ø 17 mm int.",
+     "RemainingOpenQuantity": 500,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 8668,
+   "DocNum": 261515,
+   "CardCode": "P0939",
+   "CardName": "Amazon EU S.a.r.L.",
+   "DocDueDate": "2026-09-24",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "GG_VARIOS",
+     "ItemDescription": "VENENO PARA RATAS",
+     "RemainingOpenQuantity": 2,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  }
+ ],
+ "orders": [
+  {
+   "DocEntry": 38899,
+   "DocNum": 263515,
+   "CardCode": "C1197",
+   "CardName": "GRAPLI APLICACIONES DE GRABADO LASER S.L.",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ZAC0091_1436",
+     "ItemDescription": "CARATULA CAJA EFDI (NFC) 95X45MM CON 4 AUJEROS",
+     "RemainingOpenQuantity": 110,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38898,
+   "DocNum": 263514,
+   "CardCode": "C706",
+   "CardName": "ASZENDE S.L.U",
+   "DocDueDate": "2026-10-02",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ASZ_FLAT_180/200X700",
+     "ItemDescription": "BOT. CABINA FLAT 180/200X700",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "ASZ_CONTRABOTONERA",
+     "ItemDescription": "Caja CONTRABOTONERA PARA BOTONERA FLAT ESTANDAR",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "ME_PULS_MD7_ABRIRP_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL ABREP BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "ME_PULS_MD7_ALARMA_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL ALARMA BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 4,
+     "ItemCode": "ME_PULS_MD7_0_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (0) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 5,
+     "ItemCode": "ME_PULS_MD7_1_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (1) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 6,
+     "ItemCode": "ME_PULS_MD7_2_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (2) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 7,
+     "ItemCode": "ME_PULS_MD7_3_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (3) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 8,
+     "ItemCode": "ME_PULS_MD7_4_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (4) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 9,
+     "ItemCode": "ME_PULS_MD7_5_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (5) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 10,
+     "ItemCode": "ME_PULS_MD7_AROVERDE",
+     "ItemDescription": "ARO VERDE EN \"3\"",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 11,
+     "ItemCode": "ASZ_FLAT.B1_300X100NOST",
+     "ItemDescription": "BOT.PISO FLAT PARA DISPLAY_<300X100",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 12,
+     "ItemCode": "ME_PULS_MD7_LL_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (LL) BORNA 24V",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 13,
+     "ItemCode": "ME_PULS_MD9_ESTA_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL ESTA",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 14,
+     "ItemCode": "ASZ_FLAT.A1.A2.C1_300X100NOST",
+     "ItemDescription": "BOT.PISO FLAT PARA 1/2/3PULSADORES_<300X100",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 15,
+     "ItemCode": "ME_PULS_MD9_FLECHASUB_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL FLECHA SUBIDA BORNA 24V",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 16,
+     "ItemCode": "ME_PULS_MD9_FLECHABAJ_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL FLECHA BAJADA BORNA 24V",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 17,
+     "ItemCode": "PBOT_ASZ_SUPL.EXPRESS",
+     "ItemDescription": "SUPLEMENTO EXPRESS ((10 DÍAS LABORALES))",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 18,
+     "ItemCode": "PORTES",
+     "ItemDescription": "PORTES 01",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38897,
+   "DocNum": 263513,
+   "CardCode": "C397",
+   "CardName": "ELECTROMECANICA DEL NOROESTE S.A.",
+   "DocDueDate": "2026-10-07",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "CONFIGWEB",
+     "ItemDescription": "ETIQUETA TAG AF9925",
+     "RemainingOpenQuantity": 20,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38896,
+   "DocNum": 263512,
+   "CardCode": "C1197",
+   "CardName": "GRAPLI APLICACIONES DE GRABADO LASER S.L.",
+   "DocDueDate": "2026-10-24",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "GEN_ETIQUETA PLASTICO",
+     "ItemDescription": "ETIQUETA EN PVC BLANCO 50X50",
+     "RemainingOpenQuantity": 8,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "GEN_ETIQUETA PLASTICO",
+     "ItemDescription": "PROTECTOR TRANSPARENTE FLOORGRAFIC 70X70",
+     "RemainingOpenQuantity": 8,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "GRAPLI_ALMACENES_50X50",
+     "ItemDescription": "PLACA IMP PBAS NEGRO QR Y NUMERRACION 50X50 MM BISELADA",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38895,
+   "DocNum": 263511,
+   "CardCode": "C032",
+   "CardName": "ZARDOYA OTIS S.A.",
+   "DocDueDate": "2026-10-01",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "TAA346ADH7AFZ399",
+     "ItemDescription": "TAPA ETIQUETA EUROPA",
+     "RemainingOpenQuantity": 1000,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38894,
+   "DocNum": 263510,
+   "CardCode": "C424",
+   "CardName": "BETICO COMPRESSORS S.A.U.",
+   "DocDueDate": "2026-10-08",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "4781690",
+     "ItemDescription": "CHAPA INDICADORA MANDOS Nº PLANO SBD-702-05",
+     "RemainingOpenQuantity": 20,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38893,
+   "DocNum": 263509,
+   "CardCode": "C795",
+   "CardName": "COMSAT-CONSTRUCCIONES MATARO SERVICIOS Y ASISTENCIA TECNICA,S.L.",
+   "DocDueDate": "2026-10-08",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "COMSAT_37A.E.02F",
+     "ItemDescription": "PLACA ALUM. ANOD. MOTORES PARA ABRIR Y CERRAR LATERALES",
+     "RemainingOpenQuantity": 4,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38892,
+   "DocNum": 263508,
+   "CardCode": "C051",
+   "CardName": "LORAMENDI S.COOP.",
+   "DocDueDate": "2026-10-09",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "203434/2",
+     "ItemDescription": "CHAPA ALUMINIO ATENCION ENERGIA ACUMULADA VMM-010-ING",
+     "RemainingOpenQuantity": 2,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38891,
+   "DocNum": 263507,
+   "CardCode": "C946",
+   "CardName": "INDUSTRIAS MECANICAS YURRE S.A.",
+   "DocDueDate": "2026-10-08",
+   "DocumentLines": [
+    {
+     "LineNum": 1,
+     "ItemCode": "REGLA_SERIGRAFIADA_AA_DOS_CARAS",
+     "ItemDescription": "REGLA SERIGRAFIADA ALUM.ANOD AGUJ MEDIO. 80x40MM",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38890,
+   "DocNum": 263506,
+   "CardCode": "C1454",
+   "CardName": "HOSOKAWA ALPINE SOLIDS, S.L.U. (MIGSA)",
+   "DocDueDate": "2026-10-12",
+   "DocumentLines": [
+    {
+     "LineNum": 1,
+     "ItemCode": "SD-0037-1EX_C",
+     "ItemDescription": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJ",
+     "RemainingOpenQuantity": 100,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "SD-0048-000_C",
+     "ItemDescription": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+     "RemainingOpenQuantity": 100,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 5,
+     "ItemCode": "SD-0037-000_D",
+     "ItemDescription": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+     "RemainingOpenQuantity": 200,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 6,
+     "ItemCode": "SD-0042-000_D",
+     "ItemDescription": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+     "RemainingOpenQuantity": 100,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 7,
+     "ItemCode": "SD-0041-0D",
+     "ItemDescription": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+     "RemainingOpenQuantity": 50,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38889,
+   "DocNum": 263505,
+   "CardCode": "ZAC0164",
+   "CardName": "GESTAMP BIZKAIA, S.A",
+   "DocDueDate": "2026-10-05",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "PORTES.",
+     "ItemDescription": "PORTES 03",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "ZAC0164_0024",
+     "ItemDescription": "C10_O.260.868_CARTEL ALUMINIO_MOD.PISADOR_OP70. A4. FONDO BLANCO + 2 COLORES. 4 AGUJEROS",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38888,
+   "DocNum": 263504,
+   "CardCode": "C032",
+   "CardName": "ZARDOYA OTIS S.A.",
+   "DocDueDate": "2026-12-15",
+   "DocumentLines": [
+    {
+     "LineNum": 7,
+     "ItemCode": "WAA23500D24XZ",
+     "ItemDescription": "HBB BUTTON OTIS",
+     "RemainingOpenQuantity": 30,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38887,
+   "DocNum": 263503,
+   "CardCode": "C1057",
+   "CardName": "RALOE MEDITERRANEO, S.L.",
+   "DocDueDate": "2026-10-09",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "Z20869L_PISO_2",
+     "ItemDescription": "BOTONERA EXTERIOR NEGRO RALOE CON METACRILATO",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "ME_PULS_MD7_LL_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (LL) BORNA 24V",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "Z20869L_PISO_2",
+     "ItemDescription": "BOTONERA EXTERIOR NEGRO RALOE CON METACRILATO",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "Z20869L_2",
+     "ItemDescription": "BOTONERA CABINA RALOE FONDO NEGRO",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 4,
+     "ItemCode": "ME_PULS_MD7_S_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (S) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 5,
+     "ItemCode": "ME_PULS_MD7_B_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (B) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 6,
+     "ItemCode": "ME_PULS_MD7_1_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (1) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 7,
+     "ItemCode": "ME_PULS_MD7_2_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (2) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 8,
+     "ItemCode": "ME_PULS_MD7_3_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (3) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 9,
+     "ItemCode": "ME_PULS_MD7_4_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (4) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 10,
+     "ItemCode": "ME_PULS_MD7_ALARMA_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL ALARMA BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 11,
+     "ItemCode": "ME_PULS_MD7_ABRIRP_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL ABREP BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 12,
+     "ItemCode": "ME_PULS_MD7_AROVERDE",
+     "ItemDescription": "ARO VERDE EN \"0\"",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 13,
+     "ItemCode": "PORTES",
+     "ItemDescription": "PORTES 01",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38886,
+   "DocNum": 263502,
+   "CardCode": "C706",
+   "CardName": "ASZENDE S.L.U",
+   "DocDueDate": "2026-10-01",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ASZ_FLAT_180/200X700",
+     "ItemDescription": "BOT. CABINA FLAT 180/200X700",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "ASZ_CONTRABOTONERA",
+     "ItemDescription": "Caja CONTRABOTONERA PARA BOTONERA FLAT ESTANDAR",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "ME_PULS_MD7_ABRIRP_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL ABREP BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "ME_PULS_MD7_ALARMA_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL ALARMA BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 4,
+     "ItemCode": "ME_PULS_MD7_0_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (0) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 5,
+     "ItemCode": "ME_PULS_MD7_1_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (1) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 6,
+     "ItemCode": "ME_PULS_MD7_2_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (2) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 7,
+     "ItemCode": "ME_PULS_MD7_3_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (3) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 8,
+     "ItemCode": "ME_PULS_MD7_4_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (4) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 9,
+     "ItemCode": "ME_PULS_MD7_5_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (5) BORNA 24V",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 10,
+     "ItemCode": "ME_PULS_MD7_AROVERDE",
+     "ItemDescription": "ARO VERDE EN \"3\"",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 11,
+     "ItemCode": "ASZ_FLAT.B1_300X100NOST",
+     "ItemDescription": "BOT.PISO FLAT PARA DISPLAY_<300X100",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 12,
+     "ItemCode": "ME_PULS_MD7_LL_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (LL) BORNA 24V",
+     "RemainingOpenQuantity": 6,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 13,
+     "ItemCode": "ASZ_FLAT.A1.A2.C1_300X100NOST",
+     "ItemDescription": "BOT.PISO FLAT PARA 1/2/3PULSADORES_<300X100",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 14,
+     "ItemCode": "ME_PULS_MD9_FLECHASUB_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL FLECHA SUBIDA BORNA 24V",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 15,
+     "ItemCode": "ME_PULS_MD9_FLECHABAJ_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL FLECHA BAJADA BORNA 24V",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 16,
+     "ItemCode": "ME_PULS_MD9_ESTA_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL ESTA",
+     "RemainingOpenQuantity": 5,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 17,
+     "ItemCode": "PBOT_ASZ_SUPL.EXPRESS",
+     "ItemDescription": "SUPLEMENTO EXPRESS ((10 DÍAS LABORALES))",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 18,
+     "ItemCode": "PORTES",
+     "ItemDescription": "PORTES 01",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38885,
+   "DocNum": 263501,
+   "CardCode": "C1182",
+   "CardName": "B&W POLYENGINEERING BARCELONA, SLU (KITTHER)",
+   "DocDueDate": "2026-11-07",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "2026_156_ES_02R1",
+     "ItemDescription": "BOTONERA ALUM. ANOD. FONDO NEGRO Y TEXTOS NATURAL CONEXIONES",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38884,
+   "DocNum": 263500,
+   "CardCode": "ZAC0098",
+   "CardName": "DOMUSA CALEFACCION, S.COOP.",
+   "DocDueDate": "2026-10-08",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "COTR000136",
+     "ItemDescription": "ETIQUETA EMBLEMA CMTI 130X130 GEOMETRIA ESPECIAL. EN PVC BLANCO",
+     "RemainingOpenQuantity": 100,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38883,
+   "DocNum": 263499,
+   "CardCode": "C706",
+   "CardName": "ASZENDE S.L.U",
+   "DocDueDate": "2026-10-01",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ASZ_FLAT.A1.A2.C1_300X100NOST",
+     "ItemDescription": "BOT.PISO FLAT PARA 1/2/3PULSADORES_<300X100",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 1,
+     "ItemCode": "PBOT_ASZ_SUPL.EXPRESS",
+     "ItemDescription": "SUPLEMENTO EXPRESS ((10 DÍAS LABORALES))",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 2,
+     "ItemCode": "PORTES",
+     "ItemDescription": "PORTES 01",
+     "RemainingOpenQuantity": 1,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 3,
+     "ItemCode": "ME_PULS_MD7_B_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (B) BORNA 24V",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 4,
+     "ItemCode": "ME_PULS_MD7_1_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (1) BORNA 24V",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 5,
+     "ItemCode": "ME_PULS_MD7_2_INOX_AZUL",
+     "ItemDescription": "PULSADOR INOX LED AZUL (2) BORNA 24V",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 6,
+     "ItemCode": "ME_PULS_MD9_FLECHASUB_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL FLECHA SUBIDA BORNA 24V",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 7,
+     "ItemCode": "ME_PULS_MD9_FLECHABAJ_INOX_AZUL",
+     "ItemDescription": "PILOTO INOX LED AZUL FLECHA BAJADA BORNA 24V",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    },
+    {
+     "LineNum": 8,
+     "ItemCode": "ME_PULS_SETA EMERG_DIAM 23,6MM",
+     "ItemDescription": "SETA EMERGENCIA PEQUEÑA DIAMETRO 16MM",
+     "RemainingOpenQuantity": 3,
+     "WarehouseCode": "01",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38879,
+   "DocNum": 263495,
+   "CardCode": "ZAC0273",
+   "CardName": "MARKETEER HANDELS GMBH",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "100046",
+     "ItemDescription": "LOGOFORM KEBA BRAILLE EVO BRAILLE-PIKTOGRAM BANKNOTEN 99,5X89,5",
+     "RemainingOpenQuantity": 50,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38878,
+   "DocNum": 263494,
+   "CardCode": "ZAC0273",
+   "CardName": "MARKETEER HANDELS GMBH",
+   "DocDueDate": "2026-09-30",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "ZAC0273_1597A",
+     "ItemDescription": "\"LogoMetall \"\"ABM Ergonomic Style\"\" 26x9,6 mm R2,6 thick foam adhesive\"",
+     "RemainingOpenQuantity": 2000,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  },
+  {
+   "DocEntry": 38877,
+   "DocNum": 263493,
+   "CardCode": "C1197",
+   "CardName": "GRAPLI APLICACIONES DE GRABADO LASER S.L.",
+   "DocDueDate": "2026-09-28",
+   "DocumentLines": [
+    {
+     "LineNum": 0,
+     "ItemCode": "C1197_0270",
+     "ItemDescription": "PLACA ALUMINIO EVEC 150X105X1 IMP MASA NEGRO SERIGRAFIA . ADH 120 MCR Y ESQ R",
+     "RemainingOpenQuantity": 50,
+     "WarehouseCode": "03",
+     "LineStatus": "bost_Open"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "ItemCode": "066353",
+   "ItemName": "PLACA URRETXU 100x70 mm GRANDE M-00-31-006\"",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 500,
+     "Ordered": 500
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "100046",
+   "ItemName": "LOGOFORM KEBA BRAILLE EVO BRAILLE-PIKTOGRAM BANKNOTEN 99,5X89,5",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 50,
+     "Ordered": 50
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "29469595",
+   "ItemName": "PLACA ALUMINIO VESTAS HUB ASSEMBLY 112x71 mm 4 AGUJEROS",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 500,
+     "Ordered": 500
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ATHADER_1500X900",
+   "ItemName": "PLACA ALUM. LACADO BLANCO ATHADER LOGO HORIZONTAL 1500x900X1.5 . 12 AGUJ Y ESQUINAS",
+   "BarCode": "",
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 6,
+     "Ordered": 12
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ATHADER_CT3300000",
+   "ItemName": "PLACA ATHADER 1800X400-FONDO LACADO BLANCO LOGO HORIZONTAL segun archivo, 10 AGUJEROS ESQUINAS R",
+   "BarCode": "",
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 8,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 6,
+     "Ordered": 12
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "C1197_0270",
+   "ItemName": "PLACA ALUMINIO EVEC 150X105X1 IMP MASA NEGRO SERIGRAFIA . ADH 120 MCR Y ESQ R",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 50,
+     "Ordered": 50
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "COTR000136",
+   "ItemName": "ETIQUETA EMBLEMA CMTI 130X130 GEOMETRIA ESPECIAL. EN PVC BLANCO",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 100,
+     "Ordered": 100
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "GG_VARIOS",
+   "ItemName": null,
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MCP_ACIDO SULFURICO",
+   "ItemName": "ACIDO SULFURICO 98% litros (10 BIDONES)",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MCP_ENDURECEDOR",
+   "ItemName": "ENDURECEDOR GL SERIE 8500 (250GRAMOS) \"TINTA DUBUIT\" ST-090",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MCP_PROMAT35",
+   "ItemName": "PROMAT 35 (SACOS 25 KG)",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MCP_TERMOSTATO.INFRAROJO",
+   "ItemName": "TERMOSTATO INFRAROJO SQECH LASER",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 1
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MCP_TINTADUBUI",
+   "ItemName": "TINTA DUBUIT BLACK SERIE 8500 (ST-011 NEGRO) AC-083 BLANCO",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MP_AC_5005H24_1",
+   "ItemName": "ALUMINIO CRUDO 5005 2000x1000x1mm (H24)",
+   "BarCode": "",
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 7.514,
+     "Committed": 0,
+     "Ordered": 100
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "PORTES.",
+   "ItemName": "PORTES 03",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "WAA23500D24XZ",
+   "ItemName": "HBB BUTTON OTIS",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ZAC0091_1436",
+   "ItemName": "CARATULA CAJA EFDI (NFC) 95X45MM CON 4 AUJEROS",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 110,
+     "Ordered": 110
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ZAC0164_0024",
+   "ItemName": "CARTEL ALUMINIO  A4 \"MOD PISADOR\" FONDO BLANCO + 2 COLORES. 4 AGUJEROS",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 1,
+     "Ordered": 1
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ZAC0273_1597A",
+   "ItemName": "\"LogoMetall \"\"ABM Ergonomic Style\"\" 26x9,6 mm R2,6 thick foam adhesive\"",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 2000,
+     "Ordered": 2000
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ZAC0353_0011",
+   "ItemName": "Etiqueta 55x15 mm poliéster plata mate",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ASZ_CONTRABOTONERA",
+   "ItemName": "Caja CONTRABOTONERA PARA BOTONERA FLAT ESTANDAR",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 9,
+     "Committed": 3,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ASZ_FLAT.A1.A2.C1_300X100NOST",
+   "ItemName": "BOT.PISO FLAT PARA 1/2/3PULSADORES_<300X100",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 14.01,
+     "Committed": 18,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ASZ_FLAT.B1_300X100NOST",
+   "ItemName": "BOT.PISO FLAT PARA DISPLAY_<300X100",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 7.352,
+     "Committed": 3,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ASZ_FLAT_180/200X700",
+   "ItemName": "BOT. CABINA FLAT 180/200X700",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 9.076,
+     "Committed": 2,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_0_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (0) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 17,
+     "Committed": 8,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_1_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (1) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 12,
+     "Committed": 11,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_2_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (2) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 16,
+     "Committed": 11,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_3_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (3) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 16,
+     "Committed": 8,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_4_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (4) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 6,
+     "Committed": 7,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_5_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (5) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 9,
+     "Committed": 6,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_ABRIRP_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL ABREP BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 35,
+     "Committed": 8,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_ALARMA_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL ALARMA BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 31,
+     "Committed": 9,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_AROVERDE",
+   "ItemName": "ARO VERDE EN \"0\"",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 4,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_LL_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (LL) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 92,
+     "Committed": 42,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD9_ESTA_INOX_AZUL",
+   "ItemName": "PILOTO INOX LED AZUL ESTA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 30,
+     "Committed": 11,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MP_AC_5005H24_2",
+   "ItemName": "ALUMINIO CRUDO 5005 2000x1250x2mm (H24) CON FILM 1 CARA",
+   "BarCode": "",
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0.478,
+     "Committed": 0,
+     "Ordered": 30
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MP_AC_5005H24_3",
+   "ItemName": "ALUMINIO CRUDO 5005 2000x1000x3mm (H24) ARQUITECTURAL SEPARADO POR PLÁSTICO",
+   "BarCode": "",
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 18.846,
+     "Committed": 0,
+     "Ordered": 25
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "MUESTRAS",
+   "ItemName": null,
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 288,
+     "Committed": 0,
+     "Ordered": 25
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 219,
+     "Committed": 97,
+     "Ordered": 110
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "PZL-3642",
+   "ItemName": "PLANO 130028294 ETIQ VINILO 140X30",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 30,
+     "Ordered": 30
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ZAC0420_0024B",
+   "ItemName": "Emblema Vitro 3D EUN Ø 40 mm ext. y Ø 17 mm int.",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 500,
+     "Ordered": 500
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "203434/2",
+   "ItemName": "CHAPA ALUMINIO ATENCION ENERGIA ACUMULADA VMM-010-ING",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 4,
+     "Committed": 2,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "4781690",
+   "ItemName": "CHAPA INDICADORA MANDOS Nº PLANO SBD-702-05",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 12,
+     "Committed": 20,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "COMSAT_37A.E.02F",
+   "ItemName": "PLACA ALUM. ANOD. MOTORES PARA ABRIR Y CERRAR LATERALES",
+   "BarCode": "",
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 4,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "CONFIGWEB",
+   "ItemName": null,
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 4,
+     "Committed": 20,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "GEN_ETIQUETA PLASTICO",
+   "ItemName": null,
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 16,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "GRAPLI_ALMACENES_50X50",
+   "ItemName": "PLACA IMP PBAS NEGRO QR Y NUMERRACION 50X50 MM BISELADA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 5,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_S_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (S) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 14,
+     "Committed": 1,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD9_FLECHABAJ_INOX_AZUL",
+   "ItemName": "PILOTO INOX LED AZUL FLECHA BAJADA BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 10,
+     "Committed": 13,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD9_FLECHASUB_INOX_AZUL",
+   "ItemName": "PILOTO INOX LED AZUL FLECHA SUBIDA BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 8,
+     "Committed": 13,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "PBOT_ASZ_SUPL.EXPRESS",
+   "ItemName": "SUPLEMENTO EXPRESS ((10 DÍAS LABORALES))",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "PORTES",
+   "ItemName": "PORTES 01",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 378.43,
+     "Committed": 14,
+     "Ordered": 8
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": -1,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "REGLA_SERIGRAFIADA_AA_DOS_CARAS",
+   "ItemName": "REGLA SERIGRAFIADA ALUM.ANOD AGUJ MEDIO. 80x40MM",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "SD-0037-000_D",
+   "ItemName": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 92,
+     "Committed": 200,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "SD-0037-1EX_C",
+   "ItemName": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJ",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 100,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "SD-0041-0D",
+   "ItemName": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 2,
+     "Committed": 50,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "SD-0042-000_D",
+   "ItemName": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 120,
+     "Committed": 100,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "SD-0048-000_C",
+   "ItemName": "PLACA ALUM. ANOD. ESQ. RECTAS Y AGUJE MIGSA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 60,
+     "Committed": 100,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "TAA346ADH7AFZ399",
+   "ItemName": "TAPA ETIQUETA EUROPA",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 40,
+     "Committed": 1000,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "Z20869L_2",
+   "ItemName": "BOTONERA CABINA RALOE FONDO NEGRO",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 14.125,
+     "Committed": 1,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "Z20869L_PISO_2",
+   "ItemName": "BOTONERA EXTERIOR NEGRO RALOE CON METACRILATO",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 47.046,
+     "Committed": 6,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "2026_156_ES_02R1",
+   "ItemName": "BOTONERA ALUM. ANOD. FONDO NEGRO Y TEXTOS NATURAL CONEXIONES",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 0,
+     "Committed": 1,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_MD7_B_INOX_AZUL",
+   "ItemName": "PULSADOR INOX LED AZUL (B) BORNA 24V",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 8,
+     "Committed": 4,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  },
+  {
+   "ItemCode": "ME_PULS_SETA EMERG_DIAM 23,6MM",
+   "ItemName": "SETA EMERGENCIA PEQUEÑA DIAMETRO 16MM",
+   "BarCode": null,
+   "ItemWarehouseInfoCollection": [
+    {
+     "WarehouseCode": "01",
+     "InStock": 11,
+     "Committed": 3,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "02",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "03",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    },
+    {
+     "WarehouseCode": "EXT",
+     "InStock": 0,
+     "Committed": 0,
+     "Ordered": 0
+    }
+   ]
+  }
+ ]
+}
