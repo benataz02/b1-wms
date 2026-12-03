@@ -66,6 +66,11 @@ describe('live api', () => {
     await expect(createLiveApi(fn).warehouses()).rejects.toMatchObject({ status: 502, message: 'Bad Gateway' });
   });
 
+  test('404 without SL body hints at SL_URL', async () => {
+    const fn = (async () => new Response('', { status: 404, statusText: 'Not Found' })) as unknown as typeof fetch;
+    await expect(createLiveApi(fn).warehouses()).rejects.toMatchObject({ status: 404, message: expect.stringMatching(/SL_URL/) });
+  });
+
   test('401 -> SlError status 401', async () => {
     const f = fake(() => ({ status: 401, body: { error: { code: 301, message: 'Invalid session' } } }));
     await expect(createLiveApi(f.fn).warehouses()).rejects.toMatchObject({ status: 401 });

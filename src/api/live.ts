@@ -19,7 +19,10 @@ export function createLiveApi(fetchFn: typeof fetch = (...a) => fetch(...a)): Ap
     try { json = text ? JSON.parse(text) : null; } catch { if (res.ok) throw new SlError('Respuesta no válida del Service Layer', res.status); }
     if (!res.ok) {
       const m = json?.error?.message;
-      throw new SlError((typeof m === 'string' ? m : m?.value) || res.statusText || `Error ${res.status}`, res.status);
+      const slMsg = typeof m === 'string' ? m : m?.value;
+      // no SL error body on a 404 = the Vite proxy has no SL behind it
+      if (!slMsg && res.status === 404) throw new SlError('Service Layer no encontrado: revisa SL_URL en .env y reinicia pnpm dev', 404);
+      throw new SlError(slMsg || res.statusText || `Error ${res.status}`, res.status);
     }
     return json as T;
   }

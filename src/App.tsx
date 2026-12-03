@@ -5,9 +5,10 @@ import productIcon from '@ui5/webcomponents-icons/dist/product.js';
 import { MessageStrip, Option, Select, ShellBar, SideNavigation, SideNavigationItem, Tag } from '@ui5/webcomponents-react';
 import { useEffect, useState } from 'react';
 import { api } from './api';
-import type { Warehouse } from './api/types';
+import { SlError, type Warehouse } from './api/types';
 import { Dashboard } from './screens/Dashboard';
 import { DocFlow } from './screens/DocFlow';
+import { Login } from './screens/Login';
 import { Stock } from './screens/Stock';
 import type { Screen } from './screens/types';
 
@@ -25,9 +26,19 @@ export default function App() {
   const [whs, setWhs] = useState('01');
   const [warehouses, setWarehouses] = useState<Warehouse[]>([]);
   const [error, setError] = useState('');
-  const onError = (e: unknown) => setError(e instanceof Error ? e.message : String(e));
+  const [authed, setAuthed] = useState(api.mode === 'demo');
+  const onError = (e: unknown) => {
+    if (e instanceof SlError && e.status === 401) { setAuthed(false); setError('La sesión ha caducado. Vuelve a iniciar sesión.'); return; }
+    setError(e instanceof Error ? e.message : String(e));
+  };
 
-  useEffect(() => { api.warehouses().then(setWarehouses, onError); }, []);
+  useEffect(() => { if (authed) api.warehouses().then(setWarehouses, onError); }, [authed]);
+  if (!authed) return (
+    <>
+      {error && <MessageStrip design="Critical" onClose={() => setError('')}>{error}</MessageStrip>}
+      <Login onDone={() => { setError(''); setAuthed(true); }} />
+    </>
+  );
   const props = { whs, go: setScreen, onError };
 
   return (
