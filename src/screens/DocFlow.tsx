@@ -133,7 +133,7 @@ export function DocFlow({ flow, whs, onError }: ScreenProps & { flow: keyof type
             onInput={(e) => setScan(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && onScan((e.currentTarget as unknown as { value: string }).value)} accessibleName="Escanear artículo" />
         )}
         {flow === 'pick' && <Button icon={barCodeIcon} onClick={() => onScan(scan)}>Añadir</Button>}
-        <Button onClick={() => setQty(Object.fromEntries(sel.DocumentLines.map((l) => [l.LineNum, l.RemainingOpenQuantity])))}>Marcar todo</Button>
+        <Button onClick={() => setQty(Object.fromEntries(sel.DocumentLines.map((l) => [l.LineNum, flow === 'pick' ? Math.max(0, Math.min(l.RemainingOpenQuantity, stock(l))) : l.RemainingOpenQuantity])))}>Marcar todo</Button>
         <Button onClick={() => setQty({})}>Poner a cero</Button>
       </div>
       {msg && <MessageStrip design={msg.design} onClose={() => setMsg(null)}>{msg.text}</MessageStrip>}

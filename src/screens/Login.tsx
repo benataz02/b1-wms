@@ -26,7 +26,7 @@ export function Login({ onDone }: { onDone: () => void }) {
           <Label for="user" required>Usuario</Label>
           <Input id="user" style={{ width: '100%' }} value={f.UserName} onInput={set('UserName')} required />
           <Label for="pwd" required>Contraseña</Label>
-          <Input id="pwd" style={{ width: '100%' }} type="Password" value={f.Password} onInput={set('Password')} required onKeyDown={(e) => e.key === 'Enter' && submit()} />
+          <Input id="pwd" style={{ width: '100%' }} type="Password" value={f.Password} onInput={set('Password')} required />
           {error && <MessageStrip design="Negative" hideCloseButton>{error}</MessageStrip>}
           <Bar design="Footer" endContent={<Button design="Emphasized" type="Submit" disabled={busy || !f.CompanyDB || !f.UserName}>Entrar</Button>} />
         </form>

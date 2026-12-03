@@ -61,6 +61,17 @@ describe('demo api', () => {
     expect(await whsA(api)).toMatchObject({ InStock: 8, Committed: 1 });
   });
 
+  test('delivery above stock is rejected like SL', async () => {
+    const api = createDemoApi(fx(), today);
+    const f2 = fx();
+    f2.orders[0].DocumentLines[0].RemainingOpenQuantity = 50;
+    const api2 = createDemoApi(f2, today);
+    await expect(api2.post('DeliveryNotes', { CardCode: 'C1', DocumentLines: [{ BaseType: 17, BaseEntry: 9, BaseLine: 0, Quantity: 11, WarehouseCode: '01' }] }))
+      .rejects.toThrow(/inventario negativo/);
+    expect(await whsA(api2)).toMatchObject({ InStock: 10 });
+    await expect(api.post('DeliveryNotes', { CardCode: 'C1', DocumentLines: [{ BaseType: 17, BaseEntry: 9, BaseLine: 0, Quantity: 3, WarehouseCode: '01' }] })).resolves.toBeTruthy();
+  });
+
   test('invalid post does not mutate', async () => {
     const api = createDemoApi(fx(), today);
     const bad = api.post('PurchaseDeliveryNotes', { CardCode: 'P1', DocumentLines: [

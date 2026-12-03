@@ -17,7 +17,10 @@ export function createDemoApi(fx: Fixtures, today = new Date()): Api {
       if (!line) throw new SlError(`Línea base ${t.BaseEntry}/${t.BaseLine} no encontrada o cerrada`, 400);
       if (!(t.Quantity > 0) || t.Quantity > line.RemainingOpenQuantity)
         throw new SlError(`Cantidad ${t.Quantity} no válida para la línea ${t.BaseLine + 1} (pendiente ${line.RemainingOpenQuantity})`, 400);
-      return { t, line };
+      const w = s.items.find((i) => i.ItemCode === line.ItemCode)?.ItemWarehouseInfoCollection.find((x) => x.WarehouseCode === t.WarehouseCode);
+      if (kind === 'DeliveryNotes' && t.Quantity > (w?.InStock ?? 0)) // SL default: no negative stock
+        throw new SlError(`${line.ItemCode}: la cantidad cae en inventario negativo en el almacén ${t.WarehouseCode} (stock ${w?.InStock ?? 0})`, 400);
+      return { t, line, w };
     });
 
   return {
@@ -36,10 +39,9 @@ export function createDemoApi(fx: Fixtures, today = new Date()): Api {
     },
     post: async (kind, body) => {
       const resolved = resolve(kind, body); // validate everything before mutating anything
-      for (const { t, line } of resolved) {
+      for (const { t, line, w } of resolved) {
         line.RemainingOpenQuantity -= t.Quantity;
         if (line.RemainingOpenQuantity === 0) line.LineStatus = 'bost_Close';
-        const w = s.items.find((i) => i.ItemCode === line.ItemCode)?.ItemWarehouseInfoCollection.find((x) => x.WarehouseCode === t.WarehouseCode);
         if (!w) continue;
         if (kind === 'PurchaseDeliveryNotes') { w.InStock += t.Quantity; w.Ordered = Math.max(0, w.Ordered - t.Quantity); }
         else { w.InStock -= t.Quantity; w.Committed = Math.max(0, w.Committed - t.Quantity); }

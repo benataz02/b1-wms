@@ -26,8 +26,16 @@ export function createLiveApi(fetchFn: typeof fetch = (...a) => fetch(...a)): Ap
     }
     return json as T;
   }
-  const list = <T,>(path: string, extra?: Record<string, string>) =>
-    req<{ value: T[] }>('GET', path, undefined, extra).then((r) => r.value);
+  async function list<T>(path: string, extra?: Record<string, string>): Promise<T[]> {
+    const out: T[] = [];
+    for (let p: string | undefined = path; p;) {
+      const r: { value: T[]; '@odata.nextLink'?: string } = await req('GET', p, undefined, extra);
+      out.push(...r.value);
+      const next = r['@odata.nextLink']; // SL gives it relative to /b1s/v2
+      p = next && '/' + next.replace(/^\/?(b1s\/v2\/)?/, '');
+    }
+    return out;
+  }
 
   return {
     mode: 'live',
@@ -35,7 +43,6 @@ export function createLiveApi(fetchFn: typeof fetch = (...a) => fetch(...a)): Ap
     companyLabel: () => company,
     warehouses: () => list<Warehouse>('/Warehouses?' + qs({ $select: 'WarehouseCode,WarehouseName' })),
     openDocs: async (kind, whs) => {
-      // shortcut: first 50 open docs, filtered by warehouse client-side; page with @odata.nextLink if a warehouse has more
       const docs = await list<Doc>(`/${kind}?` + qs({
         $filter: "DocumentStatus eq 'bost_Open'",
         $select: 'DocEntry,DocNum,CardCode,CardName,DocDueDate,DocumentLines',

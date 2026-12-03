@@ -46,6 +46,18 @@ describe('live api', () => {
     expect(docs[0].DocumentLines.map((l) => l.LineNum)).toEqual([0]);
   });
 
+  test('openDocs follows @odata.nextLink', async () => {
+    const doc = (DocEntry: number) => ({ DocEntry, DocNum: DocEntry, CardCode: 'C', CardName: 'N', DocDueDate: '2026-12-03', DocumentLines: [
+      { LineNum: 0, ItemCode: 'A', ItemDescription: 'a', RemainingOpenQuantity: 1, WarehouseCode: '01', LineStatus: 'bost_Open' }] });
+    const f = fake((c) => ({ body: c.url.includes('$skip=50')
+      ? { value: [doc(2)] }
+      : { value: [doc(1)], '@odata.nextLink': "Orders?$filter=DocumentStatus eq 'bost_Open'&$skip=50" } }));
+    const docs = await createLiveApi(f.fn).openDocs('Orders', '01');
+    expect(docs.map((d) => d.DocEntry)).toEqual([1, 2]);
+    expect(f.calls[1].url.startsWith('/b1s/v2/Orders?')).toBe(true);
+    expect(f.calls[1].init.headers).toMatchObject({ Prefer: 'odata.maxpagesize=50' });
+  });
+
   test('escapes quotes', async () => {
     const f = fake(() => ({ body: { value: [] } }));
     await createLiveApi(f.fn).searchItems("1/2'");

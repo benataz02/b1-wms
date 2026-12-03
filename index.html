@@ -5,12 +5,8 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UI5 Web Components React - Vite + TS</title>
-    <script data-ui5-config type="application/json">
-      {
-        "theme": "sap_horizon"
-      }
-    </script>
-    <script data-ui5-config type="application/json">{ "language": "es" }</script>
+    <!-- UI5 reads only the first data-ui5-config block -->
+    <script data-ui5-config type="application/json">{ "theme": "sap_horizon", "language": "es" }</script>
   </head>
   <body>
     <div id="root"></div>
